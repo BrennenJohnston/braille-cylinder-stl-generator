@@ -9,19 +9,19 @@
 -r requirements.txt
 
 # Heavy geometry processing (optional - for local server-side generation)
-numpy==2.5.3
-trimesh==5.1.0
-shapely==2.1.2
+numpy==2.5.5
+trimesh==5.2.2
+shapely==2.2.0
 mapbox_earcut==2.1.0
 scipy==1.18.1              # For mesh.fix_normals() (fallback: unify_normals)
 matplotlib==3.11.2         # For character markers (fallback: rectangles)
-manifold3d==3.5.4          # Boolean operations (not available on Vercel)
+manifold3d==3.5.5          # Boolean operations (not available on Vercel)
 rtree==1.4.1               # Spatial index for trimesh.contains() — the golden-fixture containment probes need it
 networkx==3.7            # Graph backend trimesh imports lazily for sections — the V2 keyed-cutout section probes need it
 
 # Development tools
-pytest==9.1.1
+pytest==9.2.0
 pytest-cov==7.1.0
-ruff==0.16.9               # Linting and formatting
-mypy==2.3.1               # Type checking
-pre-commit==4.6.2          # Git hooks
+ruff==0.17.6               # Linting and formatting
+mypy==2.4.1               # Type checking
+pre-commit==4.7.0          # Git hooks
